@@ -1,0 +1,44 @@
+{
+  "infraredEnabled": true,
+  "wallEchoEnabled": true,
+  "catsEyeEnabled": true,
+  "markingEnabled": true,
+  "focalLengthEnabled": true,
+  "detectInvisibleMobs": true,
+  "detectInvisiblePlayers": true,
+  "echoDetectMobs": true,
+  "echoDetectPlayers": false,
+  "markMobs": true,
+  "markPlayers": false,
+  "shareMarksWithTeam": false,
+  "infraredRanges": [
+    24,
+    40,
+    64
+  ],
+  "echoRanges": [
+    10,
+    14,
+    18
+  ],
+  "echoMaxBlocks": 1,
+  "echoPulseTicks": 30,
+  "echoPositionJitter": 0.35,
+  "markSeconds": [
+    10,
+    20,
+    30
+  ],
+  "markRange": 64,
+  "markFocusTicks": 20,
+  "markCooldownTicks": 100,
+  "maxActiveMarks": 3,
+  "scanIntervalTicks": 4,
+  "viewConeDegrees": 35.0,
+  "maxTargets": 32,
+  "creatureSpawning": true,
+  "creatureSpawnIntervalTicks": 1200,
+  "creatureSpawnChance": 0.05,
+  "creatureMaxLight": 11,
+  "creatureLensDropChance": 0.5
+}

@@ -1,0 +1,21 @@
+{
+  "description": {
+    "translate": "enchantment.veilglass.cats_eye"
+  },
+  "supported_items": "minecraft:spyglass",
+  "weight": 4,
+  "max_level": 1,
+  "min_cost": {
+    "base": 10,
+    "per_level_above_first": 8
+  },
+  "max_cost": {
+    "base": 40,
+    "per_level_above_first": 8
+  },
+  "anvil_cost": 2,
+  "slots": [
+    "hand"
+  ],
+  "exclusive_set": "#veilglass:optics"
+}

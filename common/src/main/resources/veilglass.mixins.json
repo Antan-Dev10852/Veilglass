@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "antan.veilglass.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "AbstractClientPlayerMixin",
+    "GameRendererMixin",
+    "LightTextureMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

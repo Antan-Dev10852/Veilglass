@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "veilglass",
+  "version": "${version}",
+  "name": "Veilglass",
+  "description": "Spyglass enchantments that reveal what is hard to see. Required on client and server.",
+  "authors": [
+    "antan"
+  ],
+  "license": "All Rights Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "antan.veilglass.fabric.VeilglassFabric"
+    ],
+    "client": [
+      "antan.veilglass.fabric.VeilglassFabricClient"
+    ]
+  },
+  "mixins": [
+    "veilglass.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

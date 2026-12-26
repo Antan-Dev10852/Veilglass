@@ -1,0 +1,8 @@
+/enchant @p veilglass:cats_eye
+/enchant @p veilglass:cats_eye 10
+/enchant @p veilglass:cats_eye
+/enchant @p veilglass:focal_length
+/enchant @p veilglass:infrared_sight
+/enchant @p veilglass:marking
+/enchant @p veilglass:wall_echo
+/summon veilglass:veilstalker

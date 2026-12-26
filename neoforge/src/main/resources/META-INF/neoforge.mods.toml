@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="veilglass"
+version="${version}"
+displayName="Veilglass"
+authors="antan"
+description="Spyglass enchantments that reveal what is hard to see. Required on client and server."
+
+[[mixins]]
+config="veilglass.mixins.json"
+
+[[dependencies.veilglass]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.veilglass]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"

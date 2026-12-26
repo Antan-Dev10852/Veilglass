@@ -1,0 +1,17 @@
+{
+  "infraredColor": "FF7A33",
+  "echoColor": "4FD8E0",
+  "markColor": "FFE04A",
+  "focusColor": "FFFFFF",
+  "opacity": 0.35,
+  "pulseIntensity": 0.3,
+  "pulseSpeed": 0.15,
+  "style": "SILHOUETTE",
+  "catsEyeBrightness": 0.45,
+  "focalFov": [
+    0.2,
+    0.1,
+    0.06,
+    0.035
+  ]
+}
